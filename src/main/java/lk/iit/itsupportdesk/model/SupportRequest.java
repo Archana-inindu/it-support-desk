@@ -56,4 +56,7 @@ public abstract class SupportRequest {
         this.status = status;
         this.requiredSkill = requiredSkill;
     }
+    // each request has its own type
+    public abstract String getRequestType();
+
 }
